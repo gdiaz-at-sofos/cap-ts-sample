@@ -23,6 +23,7 @@ mta_archives/
 .DS_Store
 *.orig
 *.log
+*.http
 
 *.iml
 *.flattened-pom.xml

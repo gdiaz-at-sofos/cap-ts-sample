@@ -5,6 +5,7 @@ using {
 
 namespace sofos.poultry;
 
+@singular: 'Batch'
 entity Batches : cuid, managed {
   code      : String(50);
   startDate : Date;

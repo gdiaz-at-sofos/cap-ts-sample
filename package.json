@@ -2,16 +2,30 @@
   "name": "fiori_apps_development",
   "version": "0.0.1",
   "description": "A simple CAP project.",
+  "type": "module",
   "dependencies": {
     "@sap/cds": "9.6.4",
     "express": "^4"
   },
   "devDependencies": {
+    "@cap-js/cds-typer": ">=0.1",
+    "@cap-js/cds-types": "^0.15.0",
+    "@cap-js/sqlite": "^2",
     "@sap/cds-dk": "9.6.1",
-    "@cap-js/sqlite": "^2"
+    "@types/node": "^24.0.0",
+    "tsx": "^4",
+    "typescript": "^5"
   },
   "scripts": {
     "start": "cds-serve"
   },
-  "private": true
+  "private": true,
+  "imports": {
+    "#cds-models/*": "./@cds-models/*/index.js"
+  },
+  "cds": {
+    "typer": {
+      "useEntitiesProxy": true
+    }
+  }
 }

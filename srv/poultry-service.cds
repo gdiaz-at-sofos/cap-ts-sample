@@ -1,7 +1,7 @@
 using {sofos.poultry as my} from '../db/poultry-schema';
 
 @path: 'poultry'
-@impl: './poultry-service.js'
+@impl: './poultry-service.ts'
 service PoultryService {
   @singular: 'Batch'
   entity Batches as projection on my.Batches;

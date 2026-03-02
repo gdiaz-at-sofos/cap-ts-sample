@@ -3,6 +3,10 @@
   "version": "0.0.1",
   "description": "A simple CAP project.",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gdiaz-at-sofos/cap-ts-sample.git"
+  },
   "dependencies": {
     "@cap-js/console": "^1.0.2",
     "@sap/cds": "9.6.4",
